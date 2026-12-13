@@ -1,5 +1,11 @@
 # Prompts pixel perfect
 
+[![O Segredo dos Sites Mais Bonitos da Internet (Feitos com IA)](https://i.ytimg.com/vi/P20cwvTP_v8/hqdefault.jpg)](https://www.youtube.com/watch?v=P20cwvTP_v8)
+
+**Vídeo:** [O Segredo dos Sites Mais Bonitos da Internet (Feitos com IA)](https://www.youtube.com/watch?v=P20cwvTP_v8) · **Artigo:** [Como fazer landing pages incríveis com IA: o prompt pixel perfect](https://kc1t.com/pt-br/logs/como-fazer-landing-pages-incriveis-com-ia-o-prompt-pixel-perfect-todos-os-prompts)
+
+por Kauã Miguel · [kc1t.com](https://kc1t.com) · [YouTube @kc_1t](https://www.youtube.com/@kc_1t)
+
 Os prompts, a skill e os três sites do vídeo **"O segredo das melhores landing pages"** do canal [Kauã Miguel - Dev](https://youtube.com/@kc_1t).
 
 Um prompt pixel perfect descreve o site inteiro com medida, cor e tempo exatos, em oito partes: fontes, cores, assets, estrutura, animação, JavaScript, responsivo e checagem. Como não sobra nada pro modelo adivinhar, o resultado sai igual em qualquer IA, até nas mais baratas.
